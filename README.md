@@ -41,7 +41,7 @@ The dataset is sourced from the UCI Machine Learning Repository.
 |---|---|
 | 🌲 Isolation Forest | Unsupervised anomaly detection |
 | 🌳 Random Forest | Cooler condition classification |
-| 🔄 MLPRegressor Reconstruction Model | Anomaly detection using reconstruction error |
+| 🔄 Autoencoder-like Model (MLPRegressor) | Anomaly Detection using Reconstruction Error |
 
 ## 🔬 Methodology
 
@@ -155,4 +155,12 @@ data/processed/industrial_ai_results.csv
 - [ ] Final documentation
 
 ## ⚠️ Project Scope
+This project focuses on identifying abnormal operating conditions in a hydraulic test rig. It does not claim to predict the exact time of a future machine failure.
 
+👩‍💻 Author
+
+Ahlam Fathi
+
+Master's Student in Digital Engineering & Artificial Intelligence
+
+⭐ If you find this project interesting, feel free to explore the repository!
